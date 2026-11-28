@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: Secure Login to Websites on Windows
+message: >-
+  If you use this software in your work, research, or development,
+  please cite this repository.
+type: software
+authors:
+  - alias: PlanetCliq
+    name: PlanetCliq
+repository-code: https://github.com/PlanetCliq/secureloginforwebsitesonwindows
+url: https://github.com/PlanetCliq/secureloginforwebsitesonwindows
+abstract: >-
+  A software project focused on secure website login functionality
+  in Windows environments. The repository provides a foundation
+  for implementing and exploring website authentication workflows
+  and security-related login capabilities.
+keywords:
+  - secure login
+  - website authentication
+  - Windows security
+  - user authentication
+  - web security
+  - identity management
+  - access control
