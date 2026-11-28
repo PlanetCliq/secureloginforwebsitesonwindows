@@ -1,0 +1,59 @@
+# ============================================================
+# Citation Source Allowlist
+# Project: Secure Login for Websites on Windows
+# Organization: PlanetCliq
+# ============================================================
+
+# Purpose:
+# Define trusted source categories that may be used when validating
+# citations and references associated with this repository.
+#
+# This file is a project policy configuration document.
+# It does not automatically validate citations unless a validation
+# workflow or script explicitly consumes it.
+
+# Project sources
+github.com/PlanetCliq/secureloginforwebsitesonwindows
+github.com/PlanetCliq
+github.com
+
+# Official documentation
+docs.github.com
+learn.microsoft.com
+www.microsoft.com
+
+# Security references
+www.cisa.gov
+owasp.org
+cheatsheetseries.owasp.org
+nvd.nist.gov
+csrc.nist.gov
+
+# ============================================================
+# CITATION VALIDATION PRINCIPLES
+# ============================================================
+
+# 1. Prefer primary documentation and official specifications.
+# 2. Prefer original research publications over secondary summaries.
+# 3. Verify publication dates and author attribution.
+# 4. Do not accept fabricated or untraceable citations.
+# 5. Preserve the original source URL.
+# 6. Verify that citations support the associated claims.
+# 7. Record third-party software and license references accurately.
+# 8. Inclusion in this list does not guarantee source credibility.
+
+# ============================================================
+# EXCEPTIONS
+# ============================================================
+
+# Additional domains may be approved by maintainers when a legitimate
+# technical, academic, legal, or security-related reason exists.
+#
+# Each exception should be documented in the relevant pull request.
+
+# ============================================================
+# REVIEW POLICY
+# ============================================================
+
+# Maintainers should review changes to this file before merging.
+# Automated validation should reject malformed or unauthorized entries.
