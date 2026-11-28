@@ -1,0 +1,124 @@
+# ============================================================
+# Secure Login for Websites on Windows
+# Git Attributes Configuration
+# ============================================================
+
+# Default text normalization
+* text=auto
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+*.rst text eol=lf
+*.adoc text eol=lf
+
+# Legal and citation documents
+LICENSE text eol=lf
+NOTICE text eol=lf
+CITATION.cff text eol=lf
+AUTHORS.md text eol=lf
+CONTRIBUTORS.md text eol=lf
+
+# GitHub metadata
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.editorconfig text eol=lf
+.citation-allowlist text eol=lf
+CODEOWNERS text eol=lf
+
+# YAML and configuration
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.jsonc text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.xml text eol=lf
+*.config text eol=lf
+
+# Source code
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.py text eol=lf
+*.cs text eol=lf
+*.vb text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.java text eol=lf
+*.go text eol=lf
+*.rs text eol=lf
+*.php text eol=lf
+*.rb text eol=lf
+*.swift text eol=lf
+
+# Web assets
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.svg text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+
+# Shell scripts
+*.sh text eol=lf
+
+# Windows project files
+*.sln text eol=crlf
+*.csproj text eol=lf
+*.props text eol=lf
+*.targets text eol=lf
+
+# Lockfiles
+package-lock.json text eol=lf
+yarn.lock text eol=lf
+pnpm-lock.yaml text eol=lf
+Cargo.lock text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.webp binary
+*.pdf binary
+*.exe binary
+*.dll binary
+*.msi binary
+*.msix binary
+*.appx binary
+*.zip binary
+*.7z binary
+*.rar binary
+*.gz binary
+*.tar binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pfx binary
+*.p12 binary
+*.cer binary
+*.crt binary
+*.snk binary
+
+# Database files
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+
+# Avoid unnecessary diffs in generated files
+*.min.js -diff
+*.min.css -diff
+
+# Preserve GitHub-friendly text normalization.
+# Review this configuration when introducing new file formats.
