@@ -1,0 +1,56 @@
+# ============================================================
+# Repository-wide default ownership
+# ============================================================
+# Replace with verified GitHub usernames or team handles.
+# The following organization reference must also be verified.
+
+* @PlanetCliq
+
+# ============================================================
+# Core documentation
+# ============================================================
+
+/README.md @PlanetCliq
+/CONTRIBUTING.md @PlanetCliq
+/CODE_OF_CONDUCT.md @PlanetCliq
+/GOVERNANCE.md @PlanetCliq
+
+# ============================================================
+# Security-related files
+# ============================================================
+
+/SECURITY.md @PlanetCliq
+/SECURITY-ACKNOWLEDGMENTS.md @PlanetCliq
+/.citation-allowlist @PlanetCliq
+
+# ============================================================
+# Legal and attribution
+# ============================================================
+
+/LICENSE @PlanetCliq
+/NOTICE @PlanetCliq
+/CITATION.cff @PlanetCliq
+/AUTHORS.md @PlanetCliq
+/CONTRIBUTORS.md @PlanetCliq
+
+# ============================================================
+# Project maintenance
+# ============================================================
+
+/CHANGELOG.md @PlanetCliq
+/UPGRADING.md @PlanetCliq
+/MAINTAINERS.md @PlanetCliq
+/SUPPORT.md @PlanetCliq
+
+# ============================================================
+# Development configuration
+# ============================================================
+
+/.gitignore @PlanetCliq
+/.editorconfig @PlanetCliq
+/.gitattributes @PlanetCliq
+
+# IMPORTANT:
+# GitHub usernames and team references must be verified.
+# CODEOWNERS only enforces review requirements when repository
+# branch protection or rulesets are configured appropriately.
