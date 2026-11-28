@@ -1,0 +1,181 @@
+# ============================================================
+# Secure Login for Websites on Windows
+# Git Ignore Configuration
+# ============================================================
+
+# Operating system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Windows temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*.swo
+*.log
+*.cache
+
+# IDE and editor settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+# Build artifacts
+build/
+dist/
+out/
+publish/
+artifacts/
+coverage/
+test-results/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+*.csproj.user
+*.vbproj.user
+*.sln.docstates
+
+# Java
+target/
+.gradle/
+.gradle-cache/
+*.class
+
+# Rust
+target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+secrets/
+private/
+credentials/
+credentials.json
+secrets.json
+token.json
+tokens.json
+auth.json
+
+# Local application data
+data/
+userdata/
+user-data/
+local-data/
+profiles/
+sessions/
+cookies/
+vault/
+backups/
+
+# Browser and authentication data
+browser-data/
+browser-profile/
+browser-profiles/
+webview-data/
+session-data/
+*.sqlite-wal
+*.sqlite-shm
+
+# Test output and temporary data
+*.coverage
+coverage.xml
+test-output/
+tmp/
+temp/
+
+# Package archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.exe
+*.msi
+*.msix
+*.appx
+
+# Certificates and signing materials
+*.snk
+*.pfx
+*.p12
+*.jks
+*.keystore
+
+# Logs and diagnostic data
+logs/
+diagnostics/
+crash-dumps/
+*.dmp
+*.stackdump
+
+# Local configuration overrides
+config.local.*
+settings.local.*
+appsettings.Development.local.json
+
+# Preserve intentional example configuration
+!.env.example
+!config.example.*
+!settings.example.*
+
+# Do not ignore:
+# - LICENSE
+# - NOTICE
+# - README.md
+# - CITATION.cff
+# - Security documentation
+# - Source code
+# - Tests
+# - Required dependency lockfiles
