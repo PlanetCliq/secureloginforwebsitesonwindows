@@ -1,0 +1,122 @@
+# EditorConfig
+# Consistent editor formatting for Secure Login for Websites on Windows
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.md]
+indent_size = 2
+trim_trailing_whitespace = false
+
+[*.cff]
+indent_size = 2
+
+[*.yml]
+indent_size = 2
+
+[*.yaml]
+indent_size = 2
+
+[*.json]
+indent_size = 2
+
+[*.jsonc]
+indent_size = 2
+
+[*.xml]
+indent_size = 2
+
+[*.html]
+indent_size = 2
+
+[*.css]
+indent_size = 2
+
+[*.scss]
+indent_size = 2
+
+[*.js]
+indent_size = 2
+
+[*.jsx]
+indent_size = 2
+
+[*.ts]
+indent_size = 2
+
+[*.tsx]
+indent_size = 2
+
+[*.py]
+indent_size = 4
+
+[*.cs]
+indent_size = 4
+
+[*.csx]
+indent_size = 4
+
+[*.vb]
+indent_size = 4
+
+[*.ps1]
+indent_size = 4
+
+[*.psm1]
+indent_size = 4
+
+[*.psd1]
+indent_size = 4
+
+[*.bat]
+indent_size = 2
+
+[*.cmd]
+indent_size = 2
+
+[*.sh]
+indent_size = 2
+
+[*.sql]
+indent_size = 4
+
+[*.toml]
+indent_size = 2
+
+[*.ini]
+indent_size = 2
+
+[*.properties]
+indent_size = 2
+
+[*.sln]
+indent_size = 4
+
+[*.csproj]
+indent_size = 2
+
+[*.props]
+indent_size = 2
+
+[*.targets]
+indent_size = 2
+
+[*.svg]
+indent_size = 2
+
+[*.lock]
+indent_size = 2
+
+[Makefile]
+indent_style = tab
+
+[*.{png,jpg,jpeg,gif,ico,pdf,exe,dll,zip,7z}]
+insert_final_newline = false
+trim_trailing_whitespace = false
