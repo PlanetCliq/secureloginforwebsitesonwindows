@@ -1,0 +1,81 @@
+THIRD-PARTY NOTICES
+
+Project:
+Secure Login for Websites on Windows
+
+Repository:
+https://github.com/PlanetCliq/secureloginforwebsitesonwindows
+
+Organization:
+PlanetCliq
+
+------------------------------------------------------------
+
+1. GENERAL NOTICE
+
+This file is intended to identify third-party software, libraries,
+documentation, assets, and other materials included or distributed
+with this project.
+
+Third-party materials remain subject to their respective licenses
+and copyright notices.
+
+------------------------------------------------------------
+
+2. THIRD-PARTY COMPONENTS
+
+No third-party component attribution is asserted in this initial
+NOTICE file.
+
+The actual project dependencies, bundled components, assets, and
+distribution contents must be audited before this statement is
+treated as a completed third-party inventory.
+
+------------------------------------------------------------
+
+3. REQUIRED ATTRIBUTION
+
+For every third-party component included in a distribution:
+
+- Record the component name.
+- Record the version.
+- Identify the copyright holder.
+- Identify the applicable license.
+- Preserve required notices.
+- Include required license text.
+- Document modifications where required.
+- Respect redistribution restrictions.
+
+------------------------------------------------------------
+
+4. TRADEMARKS
+
+Third-party product names, logos, and trademarks remain the property
+of their respective owners.
+
+Reference to a third-party product does not imply endorsement,
+partnership, or affiliation.
+
+------------------------------------------------------------
+
+5. DISCLAIMER
+
+This NOTICE does not replace individual third-party licenses.
+
+Where a third-party license imposes additional requirements,
+those requirements take precedence for the relevant component.
+
+------------------------------------------------------------
+
+6. MAINTENANCE
+
+Maintainers should review this document whenever:
+
+- Dependencies are added.
+- Dependencies are removed.
+- Dependencies are upgraded.
+- Assets are bundled.
+- External source code is incorporated.
+- Distribution packaging changes.
+
+Last review: Not yet recorded.
